@@ -1,0 +1,42 @@
+:root {
+  --bg: #f3f6fb;
+  --card: #ffffff;
+  --text: #17213a;
+  --main: #2745c7;
+  --line: #c9d2e6;
+  --star: #e7a100;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Trebuchet MS", "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+
+nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 16px 6%; background: var(--card); position: sticky; top: 0; border-bottom: 1px solid var(--line); }
+nav a { margin-left: 18px; color: var(--text); text-decoration: none; }
+nav a:hover { color: var(--main); }
+
+main { max-width: 800px; margin: auto; padding: 0 20px; }
+header { padding: 72px 0; }
+h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.15; margin-bottom: 16px; }
+section { padding: 40px 0; border-top: 1px solid var(--line); scroll-margin-top: 70px; }
+h2 { margin-bottom: 14px; }
+
+.button { display: inline-block; margin-top: 18px; padding: 11px 22px; background: var(--main); color: #fff; border: 0; border-radius: 6px; font: inherit; text-decoration: none; cursor: pointer; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin-top: 14px; }
+.skills li { border: 1px solid var(--main); color: var(--main); padding: 3px 12px; border-radius: 20px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+article, form, #list li { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+
+label { display: block; margin: 12px 0 4px; font-weight: bold; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 6px; font: inherit; }
+#stars button { background: none; border: 0; font-size: 2rem; color: var(--line); cursor: pointer; }
+#stars button.active { color: var(--star); }
+#status { margin-top: 10px; }
+
+#average { margin: 28px 0 12px; }
+#list { list-style: none; }
+#list li { margin-bottom: 12px; overflow-wrap: anywhere; }
+#list .score { color: var(--star); margin-left: 8px; }
+#list button { background: none; border: 0; color: #b42318; cursor: pointer; }
+
+footer { text-align: center; padding: 24px; }

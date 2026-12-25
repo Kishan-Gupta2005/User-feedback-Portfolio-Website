@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <strong>Your Name</strong>
+    <div>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#feedback">Feedback</a>
+    </div>
+  </nav>
+
+  <main>
+    <header>
+      <h1>I build simple, useful websites.</h1>
+      <p>Web developer learning and creating with HTML, CSS and JavaScript.</p>
+      <a class="button" href="#projects">See my projects</a>
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a student who enjoys turning ideas into web pages. Replace this with your own story.</p>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article><h3>To-do list</h3><p>Add, complete and delete daily tasks.</p></article>
+        <article><h3>Calculator</h3><p>A clean calculator for everyday sums.</p></article>
+        <article><h3>Weather app</h3><p>Shows the forecast for any city.</p></article>
+      </div>
+    </section>
+
+    <section id="feedback">
+      <h2>Feedback</h2>
+      <form id="form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" maxlength="40">
+
+        <label for="email">Email (not shown publicly)</label>
+        <input id="email" type="email">
+
+        <label id="rating-label">Rating</label>
+        <div id="stars" role="group" aria-labelledby="rating-label"></div>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" maxlength="300"></textarea>
+
+        <p id="status" role="status"></p>
+        <button class="button" type="submit">Send feedback</button>
+      </form>
+
+      <h3 id="average">No feedback yet</h3>
+      <ul id="list"></ul>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Your Name</footer>
+  <script src="script.js"></script>
+</body>
+</html>
